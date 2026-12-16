@@ -1,5 +1,5 @@
 import React, { useEffect, useState } from "react";
-import { Link, Route, Routes } from "react-router-dom";
+import { Link, Route, Routes } from "react-router";
 
 import OBR, { Player } from "@owlbear-rodeo/sdk";
 import About from "./About";
