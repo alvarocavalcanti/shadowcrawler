@@ -36,7 +36,7 @@ const Main: React.FC<{ player: boolean }> = ({ player }) => {
   ]);
 
   useEffect(() => {
-    let timer: NodeJS.Timeout;
+    let timer: ReturnType<typeof setTimeout>;
     const isCountdownMode = mode === timerModes.oneHour || mode === timerModes.custom;
     
     if (timerRunning && isCountdownMode && countdown > 0) {
